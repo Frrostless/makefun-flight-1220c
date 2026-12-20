@@ -1,5 +1,9 @@
 # SKY ATLAS — 12 Routes · 120 Targets · 5 Aircraft · 8 Airfields
 
+[![make.fun · best-flight-game-20261220-1200](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261220-1200/Frrostless/makefun-flight-1220c/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261220-1200/Frrostless/makefun-flight-1220c/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+
 [![Play offline](https://img.shields.io/badge/play-offline%20in%20browser-2ea44f)](#how-to-play)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![No build step](https://img.shields.io/badge/build-none%20·%20static%20files-orange)](#layout)
