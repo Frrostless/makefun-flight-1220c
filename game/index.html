@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SKY ATLAS — 12 Routes · 120 Targets · 5 Aircraft · 8 Airfields</title>
+<meta name="description" content="SKY ATLAS: a complete flight game in the browser. 12 routes, 120 ring targets, 5 aircraft, 8 airfields, 6 weathers, 10 missions. Take off, thread the rings, mind the fuel, land it like you mean it.">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #0d1b33;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  #sky {
+    display: block;
+    width: 100vw;
+    height: 100vh;
+    cursor: crosshair;
+    touch-action: none;
+  }
+  #fallback {
+    position: fixed;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    color: #eaf4ff;
+    background: #0d1b33;
+    text-align: center;
+    padding: 24px;
+  }
+</style>
+</head>
+<body>
+<canvas id="sky" aria-label="SKY ATLAS flight game canvas"></canvas>
+<div id="fallback">
+  <div>
+    <h1>SKY ATLAS</h1>
+    <p>12 Routes · 120 Targets · 5 Aircraft · 8 Airfields</p>
+    <p>This flight game needs JavaScript and a desktop browser with canvas support.</p>
+  </div>
+</div>
+<noscript>
+  <style>#fallback { display: flex; }</style>
+</noscript>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
